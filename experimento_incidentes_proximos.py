@@ -3,10 +3,11 @@ import random
 import math
 import matplotlib.pyplot as plt
 
-# 1. Algoritmo Ingênuo O(n^2)
+#calculo de distância
 def dist(p1, p2):
     return math.sqrt((p1[0] - p2[0])**2 + (p1[1] - p2[1])**2)
 
+# 1. Algoritmo Ingênuo O(n^2)
 def brute_force(points):
     min_d = float('inf')
     for i in range(len(points)):
@@ -40,7 +41,7 @@ def closest_recursive(points_sorted_x):
 # 3. Metodologia Experimental Ajustada
 def medir_tempos_correto():
     # Tamanhos conforme sugestão: 100 até 2000
-    tamanhos = range(100, 10100, 200) #38 min pra 10100
+    tamanhos = range(100, 10100, 200) #38 minutos
     tempos_brute = []
     tempos_dc = []
     
